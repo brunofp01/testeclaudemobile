@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Monitora imóveis novos para alugar em Lourdes (Belo Horizonte) no QuintoAndar.
 
-Uso:  python3 scraper/quintoandar.py
+Uso:  python3 scraper/quintoandar.py [venda|aluguel]   (padrão: venda)
 - Consulta a API de busca do site (ordenada por mais recentes) e filtra por bairro.
 - Compara com scraper/seen.json. Na 1ª execução só cria a base (nada é "novo").
 - Imprime um relatório em Markdown com os imóveis novos e atualiza seen.json.
@@ -13,16 +13,23 @@ API = "https://apigw.prod.quintoandar.com.br/house-listing-search/v2/search/list
 SLUG = "lourdes-belo-horizonte-mg-brasil"
 BAIRRO = "Lourdes"
 PAGE = 100
-FIELDS = ["id", "type", "area", "bedrooms", "parkingSpaces", "rent", "totalCost",
-          "iptuPlusCondominium", "address", "neighbourhood", "regionName", "city"]
+JANELA = 1000  # a API recusa offsets acima disso; basta, pois a lista vem dos mais recentes
 HERE = os.path.dirname(os.path.abspath(__file__))
-SEEN = os.path.join(HERE, "seen.json")
+MODO = sys.argv[1] if len(sys.argv) > 1 else "venda"
+if MODO not in ("venda", "aluguel"):
+    sys.exit("Modo deve ser 'venda' ou 'aluguel'")
+CONTEXTO = {"venda": "SALE", "aluguel": "RENT"}[MODO]
+URL_BASE = {"venda": "comprar", "aluguel": "alugar"}[MODO]
+SEEN = os.path.join(HERE, "seen.json" if MODO == "aluguel" else "seen_venda.json")
+FIELDS = ["id", "type", "area", "bedrooms", "parkingSpaces", "iptuPlusCondominium",
+          "address", "neighbourhood", "regionName", "city"]
+FIELDS += ["salePrice"] if MODO == "venda" else ["rent", "totalCost"]
 
 
 def fetch(offset):
     body = {
         "context": {"mapShowing": False, "listShowing": True, "isSSR": False},
-        "filters": {"businessContext": "RENT", "location": {
+        "filters": {"businessContext": CONTEXTO, "location": {
             "coordinate": {"lat": -19.930935, "lng": -43.942724},
             "neighborhood": BAIRRO, "city": "Belo Horizonte", "countryCode": "BR"}},
         "sorting": {"criteria": "MOST_RECENT", "order": "DESC"},
@@ -52,7 +59,7 @@ def listar():
             s["id"] = str(h["_id"])
             itens[s["id"]] = s
         offset += PAGE
-        if offset >= hits["total"]["value"] or not hits["hits"]:
+        if offset >= min(hits["total"]["value"], JANELA) or not hits["hits"]:
             return list(itens.values())
 
 
@@ -61,9 +68,12 @@ def em_lourdes(s):
 
 
 def linha(s):
+    if MODO == "venda":
+        preco = f"venda R$ {s.get('salePrice')}, cond.+IPTU R$ {s.get('iptuPlusCondominium')}"
+    else:
+        preco = f"aluguel R$ {s.get('rent')}, total R$ {s.get('totalCost')}"
     return (f"- **{s.get('type','Imóvel')}** em {s.get('address','?')} "
-            f"({s.get('neighbourhood')}) — aluguel R$ {s.get('rent')}, "
-            f"total R$ {s.get('totalCost')}, {s.get('area')} m², "
+            f"({s.get('neighbourhood')}) — {preco}, {s.get('area')} m², "
             f"{s.get('bedrooms')} quarto(s), {s.get('parkingSpaces')} vaga(s) — "
             f"https://www.quintoandar.com.br/imovel/{s['id']}")
 
@@ -79,9 +89,9 @@ def main():
     novos = [s for s in imoveis if s["id"] not in seen]
     for s in imoveis:
         seen.setdefault(s["id"], {"first_seen": hoje})
-        seen[s["id"]].update(last_seen=hoje, rent=s.get("rent"), address=s.get("address"))
+        seen[s["id"]].update(last_seen=hoje, preco=s.get("salePrice" if MODO == "venda" else "rent"), address=s.get("address"))
     json.dump(seen, open(SEEN, "w"), indent=1, ensure_ascii=False, sort_keys=True)
-    print(f"# QuintoAndar — aluguel em {BAIRRO} ({hoje})")
+    print(f"# QuintoAndar — {MODO} em {BAIRRO} ({hoje})")
     print(f"{len(imoveis)} imóveis ativos; {len(seen)} já vistos no total.\n")
     if primeira:
         print("Primeira execução: base criada, nenhum imóvel marcado como novo.")
