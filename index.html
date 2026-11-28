@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Landing Page</title>
+  <meta name="description" content="Landing page moderna e responsiva.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a href="#" class="logo">Marca<span>.</span></a>
+      <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+      <nav id="menu">
+        <a href="#recursos">Recursos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#planos">Planos</a>
+        <a href="#contato" class="btn btn-small">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Transforme suas ideias em <span class="grad">resultados</span></h1>
+        <p>Uma solução simples e poderosa para fazer seu negócio crescer. Comece hoje mesmo.</p>
+        <div class="hero-actions">
+          <a href="#contato" class="btn">Começar agora</a>
+          <a href="#recursos" class="btn btn-outline">Saiba mais</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="recursos" class="section">
+      <div class="container">
+        <h2>Recursos</h2>
+        <div class="grid">
+          <article class="card"><div class="icon">⚡</div><h3>Rápido</h3><p>Desempenho otimizado para carregar em instantes.</p></article>
+          <article class="card"><div class="icon">🔒</div><h3>Seguro</h3><p>Seus dados protegidos com as melhores práticas.</p></article>
+          <article class="card"><div class="icon">📱</div><h3>Responsivo</h3><p>Funciona perfeitamente em celular, tablet e desktop.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section alt">
+      <div class="container about">
+        <div>
+          <h2>Sobre nós</h2>
+          <p>Somos uma equipe apaixonada por criar experiências incríveis. Nosso objetivo é ajudar você a alcançar mais com menos esforço.</p>
+        </div>
+        <div class="stats">
+          <div><strong>+500</strong><span>Clientes</span></div>
+          <div><strong>99%</strong><span>Satisfação</span></div>
+          <div><strong>24/7</strong><span>Suporte</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="planos" class="section">
+      <div class="container">
+        <h2>Planos</h2>
+        <div class="grid">
+          <article class="card"><h3>Básico</h3><p class="price">R$ 29<small>/mês</small></p><ul><li>1 projeto</li><li>Suporte por e-mail</li></ul><a href="#contato" class="btn btn-outline">Escolher</a></article>
+          <article class="card featured"><h3>Pro</h3><p class="price">R$ 79<small>/mês</small></p><ul><li>10 projetos</li><li>Suporte prioritário</li></ul><a href="#contato" class="btn">Escolher</a></article>
+          <article class="card"><h3>Empresa</h3><p class="price">R$ 199<small>/mês</small></p><ul><li>Ilimitado</li><li>Gerente dedicado</li></ul><a href="#contato" class="btn btn-outline">Escolher</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section alt">
+      <div class="container narrow">
+        <h2>Fale conosco</h2>
+        <form id="form">
+          <input type="text" name="nome" placeholder="Seu nome" required>
+          <input type="email" name="email" placeholder="Seu e-mail" required>
+          <textarea name="mensagem" rows="4" placeholder="Sua mensagem" required></textarea>
+          <button type="submit" class="btn">Enviar</button>
+          <p id="msg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="ano"></span> Marca. Todos os direitos reservados.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
