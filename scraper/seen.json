@@ -1,0 +1,614 @@
+{
+ "892898004": {
+  "address": "Rua São Paulo",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 3950
+ },
+ "893277180": {
+  "address": "Rua Antônio Aleixo",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 3366
+ },
+ "893485757": {
+  "address": "Rua Curitiba",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 4500
+ },
+ "893544660": {
+  "address": "Rua Rio de Janeiro",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 4000
+ },
+ "893546295": {
+  "address": "Rua São Paulo",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 2715
+ },
+ "893548995": {
+  "address": "Rua Bernardo Guimarães",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 6500
+ },
+ "893552285": {
+  "address": "Rua dos Aimorés",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 7900
+ },
+ "893700721": {
+  "address": "Rua Gonçalves Dias",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 25000
+ },
+ "893809022": {
+  "address": "Rua Gonçalves Dias",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 2295
+ },
+ "893945990": {
+  "address": "Rua Rio de Janeiro",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 3500
+ },
+ "893993740": {
+  "address": "Rua São Paulo",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 5600
+ },
+ "893998022": {
+  "address": "Rua dos Aimorés",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 25000
+ },
+ "894100387": {
+  "address": "Rua Bernardo Guimarães",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 6700
+ },
+ "894332935": {
+  "address": "Rua Gonçalves Dias",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 3260
+ },
+ "894551907": {
+  "address": "Rua Gonçalves Dias",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 4500
+ },
+ "894551988": {
+  "address": "Rua Gonçalves Dias",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 5700
+ },
+ "894593078": {
+  "address": "Rua dos Aimorés",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 6600
+ },
+ "894671160": {
+  "address": "Rua Gonçalves Dias",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 5200
+ },
+ "894777805": {
+  "address": "Rua dos Aimorés",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 4900
+ },
+ "894881459": {
+  "address": "Rua Espírito Santo",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 6700
+ },
+ "894894568": {
+  "address": "Rua São Paulo",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 4000
+ },
+ "894915891": {
+  "address": "Rua Rio de Janeiro",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 4000
+ },
+ "894970226": {
+  "address": "Avenida Olegário Maciel",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 5250
+ },
+ "894978503": {
+  "address": "Rua dos Aimorés",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 10500
+ },
+ "894981268": {
+  "address": "Avenida Olegário Maciel",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 9500
+ },
+ "895039325": {
+  "address": "Rua Santa Catarina",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 15800
+ },
+ "895044223": {
+  "address": "Rua Gonçalves Dias",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 6880
+ },
+ "895122515": {
+  "address": "Rua Santa Catarina",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 11250
+ },
+ "895140707": {
+  "address": "Rua dos Timbiras",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 3780
+ },
+ "895161312": {
+  "address": "Rua Bernardo Guimarães",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 15750
+ },
+ "895161722": {
+  "address": "Rua Professor Antônio Aleixo",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 10500
+ },
+ "895170765": {
+  "address": "Rua Alvarenga Peixoto",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 15750
+ },
+ "895177607": {
+  "address": "Rua dos Timbiras",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 2500
+ },
+ "895187961": {
+  "address": "Rua Espírito Santo",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 27190
+ },
+ "895197174": {
+  "address": "Rua dos Aimorés",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 7600
+ },
+ "895212166": {
+  "address": "Avenida Olegário Maciel",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 12000
+ },
+ "895212172": {
+  "address": "Avenida Olegário Maciel",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 12000
+ },
+ "895218642": {
+  "address": "Rua dos Aimorés",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 6570
+ },
+ "895253584": {
+  "address": "Rua Curitiba",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 7500
+ },
+ "895256454": {
+  "address": "Rua Bernardo Guimarães",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 5160
+ },
+ "895286082": {
+  "address": "Rua Curitiba",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 13800
+ },
+ "895286124": {
+  "address": "Rua Curitiba",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 13800
+ },
+ "895317340": {
+  "address": "Rua Santa Catarina",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 6500
+ },
+ "895317748": {
+  "address": "Rua Santa Catarina",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 6500
+ },
+ "895324740": {
+  "address": "Rua Rio de Janeiro",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 13000
+ },
+ "895400579": {
+  "address": "Rua dos Timbiras",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 4000
+ },
+ "895427704": {
+  "address": "Rua Rio de Janeiro",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 2794
+ },
+ "895525319": {
+  "address": "Rua Bernardo Guimarães",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 2840
+ },
+ "895538093": {
+  "address": "Avenida Bias Fortes",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 3500
+ },
+ "895549207": {
+  "address": "Rua Curitiba",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 6300
+ },
+ "895595060": {
+  "address": "Avenida Olegário Maciel",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 9500
+ },
+ "895605226": {
+  "address": "Avenida Olegário Maciel",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 9500
+ },
+ "895607691": {
+  "address": "Avenida Olegário Maciel",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 9500
+ },
+ "895610338": {
+  "address": "Rua Alvarenga Peixoto",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 6675
+ },
+ "895619807": {
+  "address": "Avenida Bias Fortes",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 2690
+ },
+ "895640445": {
+  "address": "Rua Bernardo Guimarães",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 3200
+ },
+ "895642636": {
+  "address": "Rua dos Guajajaras",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 2680
+ },
+ "895647323": {
+  "address": "Avenida Olegário Maciel",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 4500
+ },
+ "895651295": {
+  "address": "Rua dos Aimorés",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 5480
+ },
+ "895651296": {
+  "address": "Rua dos Aimorés",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 5200
+ },
+ "895658000": {
+  "address": "Rua dos Aimorés",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 5442
+ },
+ "895680312": {
+  "address": "Rua Alvarenga Peixoto",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 7200
+ },
+ "895691266": {
+  "address": "Rua Tomás Gonzaga",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 7900
+ },
+ "895696512": {
+  "address": "Praça Raul Soares",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 9750
+ },
+ "895700273": {
+  "address": "Avenida Álvares Cabral",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 4234
+ },
+ "895704269": {
+  "address": "Avenida Olegário Maciel",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 8000
+ },
+ "895704458": {
+  "address": "Rua dos Timbiras",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 3470
+ },
+ "895709388": {
+  "address": "Rua Alvarenga Peixoto",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 6100
+ },
+ "895715961": {
+  "address": "Avenida Olegário Maciel",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 8440
+ },
+ "895719015": {
+  "address": "Rua dos Aimorés",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 4950
+ },
+ "895727357": {
+  "address": "Rua Santa Catarina",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 3710
+ },
+ "895736878": {
+  "address": "Rua São Paulo",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 3780
+ },
+ "895740524": {
+  "address": "Rua São Paulo",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 2420
+ },
+ "895742487": {
+  "address": "Rua Felipe dos Santos",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 4425
+ },
+ "895747637": {
+  "address": "Rua Espírito Santo",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 16000
+ },
+ "895766257": {
+  "address": "Rua Gonçalves Dias",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 6880
+ },
+ "895777657": {
+  "address": "Rua Espírito Santo",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 3400
+ },
+ "895788275": {
+  "address": "Rua Rio de Janeiro",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 3190
+ },
+ "895789191": {
+  "address": "Rua Tomás Gonzaga",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 11060
+ },
+ "895803880": {
+  "address": "Rua Rio de Janeiro",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 2750
+ },
+ "895806625": {
+  "address": "Avenida Bias Fortes",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 5330
+ },
+ "895807591": {
+  "address": "Rua Curitiba",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 14000
+ },
+ "895810331": {
+  "address": "Rua dos Guajajaras",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 3700
+ },
+ "895811786": {
+  "address": "Avenida Bias Fortes",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 5400
+ },
+ "895831353": {
+  "address": "Rua Curitiba",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 7000
+ },
+ "895836421": {
+  "address": "Rua Bernardo Guimarães",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 5800
+ },
+ "895839639": {
+  "address": "Avenida Bias Fortes",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 3840
+ },
+ "895843863": {
+  "address": "Rua Bernardo Guimarães",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 2500
+ },
+ "895852962": {
+  "address": "Avenida Bias Fortes",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 4500
+ },
+ "895858767": {
+  "address": "Rua dos Timbiras",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 4700
+ },
+ "895862598": {
+  "address": "Avenida Bias Fortes",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 3500
+ },
+ "895868545": {
+  "address": "Rua São Paulo",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 3800
+ },
+ "895869163": {
+  "address": "Praça Raul Soares",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 15099
+ },
+ "895870368": {
+  "address": "Rua dos Aimorés",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 6400
+ },
+ "895873994": {
+  "address": "Rua Gonçalves Dias",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 5500
+ },
+ "895875431": {
+  "address": "Rua Felipe dos Santos",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 8200
+ },
+ "895877548": {
+  "address": "Rua Santa Catarina",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 4500
+ },
+ "895879681": {
+  "address": "Rua dos Guajajaras",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 4990
+ },
+ "895880294": {
+  "address": "Rua dos Aimorés",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 5500
+ },
+ "895880303": {
+  "address": "Rua Santa Catarina 1340 - Lourdes Belo Horizonte - Mg Brasil",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 6350
+ },
+ "895886929": {
+  "address": "Rua Rio de Janeiro",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 3800
+ },
+ "895896767": {
+  "address": "Rua dos Aimorés",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "rent": 5000
+ }
+}
