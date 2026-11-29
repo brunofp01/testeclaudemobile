@@ -6,7 +6,7 @@ Uso:  python3 scraper/quintoandar.py [venda|aluguel]   (padrão: venda)
 - Compara com scraper/seen.json. Na 1ª execução só cria a base (nada é "novo").
 - Imprime um relatório em Markdown com os imóveis novos e atualiza seen.json.
 """
-import json, os, ssl, sys, time, urllib.request
+import json, os, re, ssl, sys, time, urllib.error, urllib.request
 from datetime import date
 
 API = "https://apigw.prod.quintoandar.com.br/house-listing-search/v2/search/list"
@@ -63,6 +63,40 @@ def listar():
             return list(itens.values())
 
 
+def link(id_):
+    # O link sem /comprar|/alugar redireciona para o tipo errado (pode cair em anúncio desativado).
+    return f"https://www.quintoandar.com.br/imovel/{id_}/{URL_BASE}"
+
+
+def ativo(id_):
+    """True se o anúncio deste tipo (venda/aluguel) está publicado e a página abre.
+    Em erro de rede/parsing assume True, para não perder imóvel por falha momentânea."""
+    req = urllib.request.Request(link(id_), headers={"User-Agent": "Mozilla/5.0 Chrome/120"})
+    ctx = ssl.create_default_context(cafile=os.environ.get("SSL_CERT_FILE") or None)
+    for tentativa in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=30, context=ctx) as r:
+                html = r.read().decode("utf-8", "ignore")
+            break
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410):
+                return False
+            time.sleep(2)
+        except Exception:
+            time.sleep(2)
+    else:
+        return True
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html, re.S)
+    if not m:
+        return True
+    try:
+        info = json.loads(m.group(1))["props"]["pageProps"]["initialState"]["house"]["houseInfo"]
+        status = [l["status"] for l in info["listings"] if l["businessContext"] == CONTEXTO]
+    except (KeyError, TypeError, ValueError):
+        return True
+    return "publicado" in status if status else False
+
+
 def em_lourdes(s):
     return BAIRRO in (s.get("neighbourhood"), s.get("regionName"))
 
@@ -75,7 +109,7 @@ def linha(s):
     return (f"- **{s.get('type','Imóvel')}** em {s.get('address','?')} "
             f"({s.get('neighbourhood')}) — {preco}, {s.get('area')} m², "
             f"{s.get('bedrooms')} quarto(s), {s.get('parkingSpaces')} vaga(s) — "
-            f"https://www.quintoandar.com.br/imovel/{s['id']}")
+            + link(s["id"]))
 
 
 def main():
@@ -87,6 +121,14 @@ def main():
     primeira = seen is None
     seen = seen or {}
     novos = [s for s in imoveis if s["id"] not in seen]
+    if not primeira:
+        inativos = [s for s in novos if not ativo(s["id"])]
+        # inativos não entram em seen: se forem reativados, serão reportados então
+        novos = [s for s in novos if s not in inativos]
+        imoveis = [s for s in imoveis if s not in inativos]
+        if inativos:
+            print(f"(ignorados {len(inativos)} anúncio(s) desativado(s): "
+                  + ", ".join(s["id"] for s in inativos) + ")", file=sys.stderr)
     for s in imoveis:
         seen.setdefault(s["id"], {"first_seen": hoje})
         seen[s["id"]].update(last_seen=hoje, preco=s.get("salePrice" if MODO == "venda" else "rent"), address=s.get("address"))
