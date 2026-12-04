@@ -2,32 +2,38 @@
  "892925696": {
   "address": "Rua Rio de Janeiro",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 900000
  },
  "893003364": {
   "address": "Rua dos Timbiras",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1200000
  },
  "893226730": {
   "address": "Rua Gonçalves Dias",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1800000
  },
  "893293857": {
   "address": "Rua Antônio Aleixo",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 629500
  },
  "893508316": {
   "address": "Rua da Bahia",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 532000
+ },
+ "893582609": {
+  "address": "Avenida Olegário Maciel",
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04",
+  "preco": 2200000
  },
  "893590266": {
   "address": "Rua Gonçalves Dias",
@@ -38,49 +44,49 @@
  "893597526": {
   "address": "Rua Curitiba",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 810000
  },
  "893858076": {
   "address": "Rua Gonçalves Dias",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1225000
  },
  "893859039": {
   "address": "Rua dos Guajajaras",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 590000
  },
  "893954556": {
   "address": "Avenida Bias Fortes",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 480000
  },
  "894150425": {
   "address": "Rua Santa Catarina",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1800000
  },
  "894216371": {
   "address": "Rua dos Timbiras",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 905000
  },
  "894486742": {
   "address": "Rua dos Guajajaras",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 450000
  },
  "894625971": {
   "address": "Avenida Bias Fortes",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 330000
  },
  "894659404": {
@@ -92,31 +98,31 @@
  "894777805": {
   "address": "Rua dos Aimorés",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1060000
  },
  "894861799": {
   "address": "Avenida Olegário Maciel",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 2350000
  },
  "894898107": {
   "address": "Rua Marília de Dirceu",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 960000
  },
  "894915891": {
   "address": "Rua Rio de Janeiro",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 695000
  },
  "894923627": {
   "address": "Rua Alvarenga Peixoto",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1400000
  },
  "894953416": {
@@ -134,25 +140,25 @@
  "895111571": {
   "address": "Rua Gonçalves Dias",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1650000
  },
  "895146349": {
   "address": "Rua dos Timbiras",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 510000
  },
  "895148782": {
   "address": "Rua dos Timbiras",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1850000
  },
  "895170765": {
   "address": "Rua Alvarenga Peixoto",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 3575000
  },
  "895205135": {
@@ -170,31 +176,31 @@
  "895360987": {
   "address": "Avenida Álvares Cabral",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1310000
  },
  "895362514": {
   "address": "Rua São Paulo",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 360000
  },
  "895364015": {
   "address": "Rua Tomás Gonzaga",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1020000
  },
  "895408166": {
   "address": "Rua Gonçalves Dias",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1600000
  },
  "895413522": {
   "address": "Rua Rio de Janeiro",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 730000
  },
  "895473596": {
@@ -206,25 +212,25 @@
  "895506073": {
   "address": "Rua Tomás Gonzaga",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 2150000
  },
  "895519968": {
   "address": "Rua Rio de Janeiro",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 2700000
  },
  "895529418": {
   "address": "Rua da Bahia",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 970000
  },
  "895581003": {
   "address": "Rua Bernardo Guimarães",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1680000
  },
  "895611135": {
@@ -272,91 +278,91 @@
  "895616582": {
   "address": "Rua Bernardo Guimarães",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 3800000
  },
  "895626425": {
   "address": "Rua dos Aimorés",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1520000
  },
  "895633257": {
   "address": "Rua Fernandes Tourinho",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 2000000
  },
  "895639905": {
   "address": "Rua Felipe dos Santos",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1680000
  },
  "895642636": {
   "address": "Rua dos Guajajaras",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 680000
  },
  "895643176": {
   "address": "Rua dos Aimorés",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 990000
  },
  "895644660": {
   "address": "Rua Santa Catarina",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1220000
  },
  "895647323": {
   "address": "Avenida Olegário Maciel",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 950000
  },
  "895653252": {
   "address": "Rua dos Guajajaras",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 890000
  },
  "895657486": {
   "address": "Rua Felipe dos Santos",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1680000
  },
  "895658000": {
   "address": "Rua dos Aimorés",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1250000
  },
  "895658716": {
   "address": "Rua dos Aimorés",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1250000
  },
  "895659780": {
   "address": "Avenida Álvares Cabral",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1950000
  },
  "895660198": {
   "address": "Rua Rio de Janeiro",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 7000000
  },
  "895660317": {
   "address": "Rua Gonçalves Dias",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 3500000
  },
  "895660481": {
@@ -368,13 +374,13 @@
  "895662498": {
   "address": "Rua Alvarenga Peixoto",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1600000
  },
  "895684352": {
   "address": "Rua São Paulo",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 580000
  },
  "895684357": {
@@ -386,7 +392,7 @@
  "895686674": {
   "address": "Rua São Paulo",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 440000
  },
  "895688075": {
@@ -398,451 +404,451 @@
  "895688754": {
   "address": "Avenida do Contorno",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 650000
  },
  "895694881": {
   "address": "Rua Bernardo Guimarães",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 5250000
  },
  "895696512": {
   "address": "Praça Raul Soares",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1200000
  },
  "895696561": {
   "address": "Rua Santa Catarina",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 5200000
  },
  "895696991": {
   "address": "Avenida do Contorno",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 766300
  },
  "895697980": {
   "address": "Rua Curitiba",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 3950000
  },
  "895701848": {
   "address": "Rua São Paulo",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1339000
  },
  "895703297": {
   "address": "Rua da Bahia",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 2292399
  },
  "895704199": {
   "address": "Rua São Paulo",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 859000
  },
  "895704269": {
   "address": "Avenida Olegário Maciel",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 2000000
  },
  "895706667": {
   "address": "Avenida Álvares Cabral",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 550000
  },
  "895708657": {
   "address": "Avenida do Contorno",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1350000
  },
  "895712105": {
   "address": "Rua São Paulo",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1200000
  },
  "895712145": {
   "address": "Rua Santa Catarina",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1650000
  },
  "895712326": {
   "address": "Rua dos Aimorés",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 560000
  },
  "895713805": {
   "address": "Avenida Bias Fortes",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 260000
  },
  "895715961": {
   "address": "Avenida Olegário Maciel",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 2450000
  },
  "895716826": {
   "address": "Rua Bernardo Guimarães",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 990000
  },
  "895728025": {
   "address": "Rua Santa Catarina",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 5750000
  },
  "895728307": {
   "address": "Rua dos Aimorés",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1280000
  },
  "895728583": {
   "address": "Rua dos Aimorés",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1150000
  },
  "895729098": {
   "address": "Rua dos Aimorés",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1665000
  },
  "895729099": {
   "address": "Rua dos Aimorés",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1565000
  },
  "895729100": {
   "address": "Rua dos Aimorés",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 2365000
  },
  "895729197": {
   "address": "Rua Rio de Janeiro",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1100000
  },
  "895729306": {
   "address": "Rua dos Timbiras",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 550000
  },
  "895732149": {
   "address": "Rua Felipe dos Santos",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 2940000
  },
  "895732292": {
   "address": "Avenida Bias Fortes",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 530000
  },
  "895733144": {
   "address": "Rua Espírito Santo",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
-  "preco": 2032328
+  "last_seen": "2026-12-04",
+  "preco": 2052651
  },
  "895734960": {
   "address": "Rua da Bahia",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1400000
  },
  "895734962": {
   "address": "Rua dos Aimorés",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1150000
  },
  "895734996": {
   "address": "Rua dos Aimorés",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1500000
  },
  "895735547": {
   "address": "Rua Tomás Gonzaga",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1995000
  },
  "895741574": {
   "address": "Rua Espírito Santo",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 3980000
  },
  "895742127": {
   "address": "Rua Alvarenga Peixoto",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 2000000
  },
  "895742487": {
   "address": "Rua Felipe dos Santos",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1000000
  },
  "895744701": {
   "address": "Rua Curitiba",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1300000
  },
  "895748202": {
   "address": "Rua Rio de Janeiro",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 2789000
  },
  "895748621": {
   "address": "Avenida Bias Fortes",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 620000
  },
  "895756514": {
   "address": "Rua Professor Antônio Aleixo",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 2100000
  },
  "895756952": {
   "address": "Rua Gonçalves Dias",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1450000
  },
  "895758746": {
   "address": "Rua Bernardo Guimarães",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 4600000
  },
  "895759978": {
   "address": "Rua Professor Antônio Aleixo",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 550000
  },
  "895768379": {
   "address": "Rua dos Guajajaras",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1800000
  },
  "895769072": {
   "address": "Rua Espírito Santo",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 3500000
  },
  "895769285": {
   "address": "Rua São Paulo",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 550000
  },
  "895769298": {
   "address": "Rua Alvarenga Peixoto",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1600000
  },
  "895771279": {
   "address": "Rua Rio de Janeiro",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1380000
  },
  "895773067": {
   "address": "Rua dos Timbiras",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 790000
  },
  "895773073": {
   "address": "Rua Gonçalves Dias",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1768000
  },
  "895773634": {
   "address": "Rua Professor Antônio Aleixo",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 2480000
  },
  "895775591": {
   "address": "Rua Espírito Santo",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1450000
  },
  "895780488": {
   "address": "Avenida Bias Fortes",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 890000
  },
  "895781124": {
   "address": "Avenida Olegário Maciel",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 880000
  },
  "895785043": {
   "address": "Rua dos Timbiras",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 649000
  },
  "895785378": {
   "address": "Rua Alvarenga Peixoto",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 2600000
  },
  "895787495": {
   "address": "Rua Santa Catarina",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1440000
  },
  "895788599": {
   "address": "Rua Curitiba",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1850000
  },
  "895788732": {
   "address": "Rua Gonçalves Dias",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 990000
  },
  "895788755": {
   "address": "Rua Santa Catarina",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 5200000
  },
  "895791047": {
   "address": "Rua Espírito Santo",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 880000
  },
  "895791049": {
   "address": "Rua Espírito Santo",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 880000
  },
  "895791060": {
   "address": "Rua da Bahia",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1400000
  },
  "895791061": {
   "address": "Rua da Bahia",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1600000
  },
  "895791062": {
   "address": "Rua da Bahia",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 950000
  },
  "895791216": {
   "address": "Rua Curitiba",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 6700000
  },
  "895792061": {
   "address": "Rua Rio de Janeiro",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 2690000
  },
  "895793022": {
   "address": "Rua Marília de Dirceu",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1750000
  },
  "895799007": {
   "address": "Rua Bernardo Guimarães",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
-  "preco": 1790000
+  "last_seen": "2026-12-04",
+  "preco": 1649000
  },
  "895801704": {
   "address": "Rua da Bahia",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1550000
  },
  "895803697": {
   "address": "Rua Santa Catarina",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 900000
  },
  "895804363": {
   "address": "Avenida Bias Fortes",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 741771
  },
  "895806625": {
   "address": "Avenida Bias Fortes",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 850000
  },
  "895807013": {
   "address": "Rua dos Guajajaras",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 700000
  },
  "895808802": {
   "address": "Rua Curitiba",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1002210
  },
  "895813118": {
@@ -854,67 +860,67 @@
  "895814684": {
   "address": "Rua Fernandes Tourinho",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1990125
  },
  "895815066": {
   "address": "Rua Alvarenga Peixoto",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1850000
  },
  "895819297": {
   "address": "Avenida Bias Fortes",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
-  "preco": 403500
+  "last_seen": "2026-12-04",
+  "preco": 371220
  },
  "895819684": {
   "address": "Rua Alvarenga Peixoto",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1450000
  },
  "895819745": {
   "address": "Avenida Bias Fortes",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 392000
  },
  "895821776": {
   "address": "Rua dos Aimorés",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 8000000
  },
  "895827529": {
   "address": "Avenida Álvares Cabral",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1400000
  },
  "895828322": {
   "address": "Rua Curitiba",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 2849000
  },
  "895829171": {
   "address": "Rua São Paulo",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 475000
  },
  "895834267": {
   "address": "Rua Rio de Janeiro",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 437500
  },
  "895834437": {
   "address": "Rua Curitiba",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 2849000
  },
  "895837384": {
@@ -926,32 +932,32 @@
  "895844001": {
   "address": "Rua Bernardo Guimarães",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1200000
  },
  "895846369": {
   "address": "Rua dos Aimorés",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1590000
  },
  "895849592": {
   "address": "Rua Tomás Gonzaga",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1400000
  },
  "895850739": {
   "address": "Rua Fernandes Tourinho",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 3500000
  },
  "895851240": {
   "address": "Rua Antônio de Albuquerque",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
-  "preco": 2950000
+  "last_seen": "2026-12-04",
+  "preco": 2700000
  },
  "895854710": {
   "address": "Rua dos Guajajaras",
@@ -968,91 +974,103 @@
  "895860388": {
   "address": "Rua da Bahia",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1600000
  },
  "895864583": {
   "address": "Rua Espírito Santo",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 950000
  },
  "895864940": {
   "address": "Rua Espírito Santo",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
-  "preco": 1766400
+  "last_seen": "2026-12-04",
+  "preco": 1625088
  },
  "895869163": {
   "address": "Praça Raul Soares",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1200000
  },
  "895877300": {
   "address": "Avenida Bias Fortes",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1500000
  },
  "895880294": {
   "address": "Rua dos Aimorés",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1000000
  },
  "895881036": {
   "address": "Rua dos Timbiras",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 770000
  },
  "895881718": {
   "address": "Rua dos Aimorés",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 2100000
  },
  "895882022": {
   "address": "Rua Gonçalves Dias",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1950000
  },
  "895891874": {
   "address": "Rua dos Aimorés",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1398000
  },
  "895895055": {
   "address": "Rua Santa Catarina",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1754000
+ },
+ "895895396": {
+  "address": "Rua Alvarenga Peixoto",
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04",
+  "preco": 1600000
  },
  "895895435": {
   "address": "Rua São Paulo",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 700000
  },
  "895896934": {
   "address": "Rua Rio de Janeiro",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 1428000
  },
  "895897153": {
   "address": "Rua Bernardo Guimarães",
   "first_seen": "2026-11-29",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 710000
+ },
+ "895900584": {
+  "address": "Avenida Olegário Maciel",
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04",
+  "preco": 1900000
  },
  "895909744": {
   "address": "Avenida Álvares Cabral",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "preco": 510000
  }
 }
